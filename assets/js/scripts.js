@@ -35,9 +35,10 @@ var ftime = 6000
 
 function change() {
   $(elem).fadeTo(ftime, 0, function () {
-    this.innerHTML = text[counter];
+    // Inject the text WITH the HTML structure so the CSS hooks remain intact
+    this.innerHTML = '<blockquote class="blq"><h5>' + text[counter] + '</h5></blockquote>';
     
-    // FIX: Apply a modulo to the fonts array so it loops safely
+    // Now this will work perfectly because .blq exists again
     document.getElementsByClassName('blq')[0].style.fontFamily = fonts[counter % fonts.length];
     
     counter = ++counter % text.length;

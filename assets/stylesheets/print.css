@@ -1,0 +1,57 @@
+@media print {
+  /* Hide standard MkDocs UI elements and button */
+  header, 
+  .md-header, 
+  .md-sidebar, 
+  .md-tabs, 
+  .md-footer, 
+  .md-dialog,
+  #pdf-actions-container,
+  #dynamic-pdf-btn {
+    display: none !important;
+  }
+  
+  /* Expand main container to page width */
+  .md-main, 
+  .md-main__inner, 
+  .md-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Force clean black/white print layout */
+  body, .md-typeset, .md-typeset * {
+    color: #000000 !important;
+    background: transparent !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Flatten tab panels into clean sequential sections for print */
+  .tabbed-set > input:nth-child(1) ~ .tabbed-content > .tabbed-block {
+    display: block !important;
+    margin-bottom: 1.5rem !important;
+  }
+  .tabbed-labels {
+    display: none !important; /* Hide tab clickable headers on PDF */
+  }
+
+  /* Keep icons inline and cleanly sized */
+  svg, .twemoji, .md-icon {
+    vertical-align: -0.15em !important;
+    page-break-inside: avoid !important;
+  }
+  
+}
+/* Reset blockquote styles specifically for the resume content */
+.resume-quote,
+#mkdocs-decrypted-content blockquote {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 0 1rem 0 !important;
+  font-style: normal !important;
+  color: inherit !important;
+}
