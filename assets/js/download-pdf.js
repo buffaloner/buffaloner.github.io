@@ -4,8 +4,15 @@ function printResumePDF() {
 
 function injectPDFButton() {
   // Try to find the exact password input field used by the encryptcontent plugin
+  const path = window.location.pathname;
+  const isHomepage = path === "/" || path === "/index.html";
   const passwordField = document.getElementById("mkdocs-content-password");
-  
+  if (isHomepage) {
+    // Remove the button if it was previously injected (e.g., via navigation.instant)
+    const existingBtn = document.querySelector("#download-pdf-btn"); // match your button's ID/class
+    if (existingBtn) existingBtn.remove();
+    return;
+  }  
   // If the password field exists, the page is still locked. Remove button if it exists.
   if (passwordField) {
     const existingBtn = document.getElementById("dynamic-pdf-btn");
