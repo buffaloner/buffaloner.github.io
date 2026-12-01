@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://buffaloner.me/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+         <loc>https://buffaloner.me/career/ogrez/</loc>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://buffaloner.me/career/overview/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://buffaloner.me/career/resume/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://buffaloner.me/contact/overview/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://buffaloner.me/projects/buffaloner/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
     <url>
          <loc>https://buffaloner.me/projects/iflbflooo/</loc>
-         <lastmod>2026-11-30</lastmod>
+         <lastmod>2026-12-01</lastmod>
     </url>
 </urlset>
